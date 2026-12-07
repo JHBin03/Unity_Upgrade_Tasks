@@ -1,0 +1,23 @@
+# Unity-generated folders
+/Unity_30Upgrade_Tasks/[Ll]ibrary/
+/Unity_30Upgrade_Tasks/[Tt]emp/
+/Unity_30Upgrade_Tasks/[Oo]bj/
+/Unity_30Upgrade_Tasks/[Ll]ogs/
+/Unity_30Upgrade_Tasks/[Uu]ser[Ss]ettings/
+/Unity_30Upgrade_Tasks/[Bb]uild/
+/Unity_30Upgrade_Tasks/[Bb]uilds/
+/Unity_30Upgrade_Tasks/[Mm]emoryCaptures/
+/Unity_30Upgrade_Tasks/[Rr]ecordings/
+
+# Generated IDE files and local settings
+/Unity_30Upgrade_Tasks/.vs/
+/Unity_30Upgrade_Tasks/.idea/
+/Unity_30Upgrade_Tasks/*.csproj
+/Unity_30Upgrade_Tasks/*.sln
+/Unity_30Upgrade_Tasks/*.slnx
+/Unity_30Upgrade_Tasks/*.user
+/Unity_30Upgrade_Tasks/*.userprefs
+
+# OS metadata
+.DS_Store
+Thumbs.db
