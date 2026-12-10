@@ -135,6 +135,7 @@ GameObject:
   - component: {fileID: 519420031}
   - component: {fileID: 519420029}
   - component: {fileID: 519420030}
+  - component: {fileID: 519420033}
   m_Layer: 0
   m_Name: Main Camera
   m_TagString: MainCamera
@@ -240,6 +241,23 @@ Transform:
   m_Father: {fileID: 0}
   m_RootOrder: 0
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &519420033
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 519420028}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 01ec5e73c8654476ad9009bdfcdcb31f, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  playerSpriteSheet: {fileID: 2800000, guid: 3d4b4ffdad944a6a9ad300c8413db5ed, type: 3}
+  forestGroundAtlas: {fileID: 2800000, guid: 74ef40a929ee49938e7a3f53e1502fad, type: 3}
+  forestPropAtlas: {fileID: 2800000, guid: 8ad20bbac10843e09137a644f44784c4, type: 3}
+  startingSword: {fileID: 11400000, guid: 848174d99ad64ae39e2f781d4e4a06e7, type: 2}
+  playerAttackArt: {fileID: 11400000, guid: 5071681de7904c2684efd24ead3ea121, type: 2}
 --- !u!1 &619394800
 GameObject:
   m_ObjectHideFlags: 0

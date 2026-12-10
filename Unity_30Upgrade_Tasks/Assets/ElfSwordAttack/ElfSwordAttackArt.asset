@@ -1,0 +1,285 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8eaff67854034ce2a8acd8cd51bf2c25, type: 3}
+  m_Name: ElfSwordAttackArt
+  m_EditorClassIdentifier:
+  frames:
+  - texture: {fileID: 2800000, guid: c544c455d2015be086b5febd355537a9, type: 3}
+    gripX: 34
+    gripY: 45
+  - texture: {fileID: 2800000, guid: 3bf4e200cfed5e1891bdcd5636f5a7f1, type: 3}
+    gripX: 23
+    gripY: 41
+  - texture: {fileID: 2800000, guid: f6ed056b550a53cabcc15bf64db5fd51, type: 3}
+    gripX: 35
+    gripY: 43
+  - texture: {fileID: 2800000, guid: 628afd79f89d5f78954ef32ac7f2737e, type: 3}
+    gripX: 55
+    gripY: 45
+  - texture: {fileID: 2800000, guid: dc0f74e848d4568e9fce57aa0aa1cea0, type: 3}
+    gripX: 64
+    gripY: 42
+  - texture: {fileID: 2800000, guid: 7a2c26917837528690f18c1353081f4c, type: 3}
+    gripX: 33
+    gripY: 47
+  - texture: {fileID: 2800000, guid: 050e88dea0f25f37b16cc1e1e8c6e723, type: 3}
+    gripX: 32
+    gripY: 49
+  - texture: {fileID: 2800000, guid: 5e1dc108bdc157eba47a27a371199b3a, type: 3}
+    gripX: 62
+    gripY: 42
+  - texture: {fileID: 2800000, guid: df9b9065aa80567b90c3c4c70f229509, type: 3}
+    gripX: 58
+    gripY: 43
+  - texture: {fileID: 2800000, guid: 0619d007022a55d9b4efcb56b56691d5, type: 3}
+    gripX: 31
+    gripY: 44
+  - texture: {fileID: 2800000, guid: 4b1781fa7e9355e192a14839683d71a5, type: 3}
+    gripX: 20
+    gripY: 42
+  - texture: {fileID: 2800000, guid: 6b338a9b9c095800bb3edd68b33682da, type: 3}
+    gripX: 33
+    gripY: 50
+  - texture: {fileID: 2800000, guid: 97932d1ec6c95152913ddf35510a7a51, type: 3}
+    gripX: 34
+    gripY: 50
+  - texture: {fileID: 2800000, guid: 6689a52c1cdf5c72857f8ceea8b932d1, type: 3}
+    gripX: 36
+    gripY: 14
+  - texture: {fileID: 2800000, guid: 85f291f85ed5555aa4f67550c3ac77b3, type: 3}
+    gripX: 38
+    gripY: 14
+  - texture: {fileID: 2800000, guid: 496ed504141e5c8686f3acb48e437d6b, type: 3}
+    gripX: 45
+    gripY: 59
+  - texture: {fileID: 2800000, guid: cc20affbe9485926a76a7d3f44859990, type: 3}
+    gripX: 44
+    gripY: 68
+  - texture: {fileID: 2800000, guid: 4eb96a3dc6f55524aa7e85555793ff8f, type: 3}
+    gripX: 32
+    gripY: 51
+  - texture: {fileID: 2800000, guid: 8eb4df4d98d65f9181081205f9a44256, type: 3}
+    gripX: 54
+    gripY: 50
+  - texture: {fileID: 2800000, guid: 84078e4a923e5b2fb49b36356142fa00, type: 3}
+    gripX: 30
+    gripY: 39
+  - texture: {fileID: 2800000, guid: 0f8bc2c919235c3ca32914ab426ab240, type: 3}
+    gripX: 56
+    gripY: 45
+  - texture: {fileID: 2800000, guid: 2df1ee5ab8af529282f5b62149140374, type: 3}
+    gripX: 62
+    gripY: 44
+  - texture: {fileID: 2800000, guid: 288ecb3093845131a1dbbf3bee3b7b09, type: 3}
+    gripX: 68
+    gripY: 39
+  - texture: {fileID: 2800000, guid: c67228a1c59957b48f36f111d9775a60, type: 3}
+    gripX: 57
+    gripY: 51
+  - texture: {fileID: 2800000, guid: b51b6e8cb0d858aa9577d864c141bfe4, type: 3}
+    gripX: 57
+    gripY: 49
+  - texture: {fileID: 2800000, guid: 7f207f31a6875b86a6b6d1ad084b47a3, type: 3}
+    gripX: 62
+    gripY: 39
+  - texture: {fileID: 2800000, guid: 9c781e5eeb4f5021851d0e36fe8ded5c, type: 3}
+    gripX: 49
+    gripY: 44
+  - texture: {fileID: 2800000, guid: b46a25b02f43594eb1c1bf7ae8c7df9a, type: 3}
+    gripX: 20
+    gripY: 42
+  - texture: {fileID: 2800000, guid: 4762331d7e6f589ebda1125e64da83ad, type: 3}
+    gripX: 22
+    gripY: 42
+  - texture: {fileID: 2800000, guid: 8f3ddc9605335193a94790cbca0aae32, type: 3}
+    gripX: 55
+    gripY: 52
+  - texture: {fileID: 2800000, guid: 2ec9046390c2591284ffbb6daebbdf25, type: 3}
+    gripX: 58
+    gripY: 50
+  - texture: {fileID: 2800000, guid: 959dcad5ba0959b5a28be6c86fdf4a88, type: 3}
+    gripX: 37
+    gripY: 14
+  - texture: {fileID: 2800000, guid: 35cf69b1650c575fbf6e024f2ce219ed, type: 3}
+    gripX: 39
+    gripY: 20
+  - texture: {fileID: 2800000, guid: 9f792cba627c5e14b6830f0dd386f294, type: 3}
+    gripX: 46
+    gripY: 59
+  - texture: {fileID: 2800000, guid: 842a2e08dd1e5d68af810593b0ee291e, type: 3}
+    gripX: 46
+    gripY: 65
+  - texture: {fileID: 2800000, guid: bb72fe6ffb7c524790edb3087f02ee0c, type: 3}
+    gripX: 54
+    gripY: 55
+  - texture: {fileID: 2800000, guid: 84a3c44950245ef7a2ddc830449271a9, type: 3}
+    gripX: 45
+    gripY: 53
+  - texture: {fileID: 2800000, guid: c32116c2aeb65f80872c87a18bd9d1df, type: 3}
+    gripX: 30
+    gripY: 50
+  - texture: {fileID: 2800000, guid: 108195711c315aaabaee64075eebf6d2, type: 3}
+    gripX: 48
+    gripY: 54
+  - texture: {fileID: 2800000, guid: b41fd5cabccc5163b37f116fa7de4dd4, type: 3}
+    gripX: 46
+    gripY: 51
+  - texture: {fileID: 2800000, guid: a5361854f7b952d9b1c6f548cf4af968, type: 3}
+    gripX: 59
+    gripY: 44
+  - texture: {fileID: 2800000, guid: 27ddaf47bc2e5f7a893867329e713948, type: 3}
+    gripX: 45
+    gripY: 53
+  - texture: {fileID: 2800000, guid: c2d36eb3950258118dd20addd06efc59, type: 3}
+    gripX: 62
+    gripY: 38
+  - texture: {fileID: 2800000, guid: ffe579da8ef352a5b71a010edb09ae9c, type: 3}
+    gripX: 55
+    gripY: 45
+  - texture: {fileID: 2800000, guid: 7a98ec5368d25d2cb93dc7a533428eed, type: 3}
+    gripX: 47
+    gripY: 51
+  - texture: {fileID: 2800000, guid: f1809e05ad53540d84c71da39e194edd, type: 3}
+    gripX: 45
+    gripY: 53
+  - texture: {fileID: 2800000, guid: 2abd97c0cc2a592ca2ea80a9a907bfc6, type: 3}
+    gripX: 37
+    gripY: 57
+  - texture: {fileID: 2800000, guid: 7cf51a518c89571c8be956698edd6130, type: 3}
+    gripX: 45
+    gripY: 52
+  - texture: {fileID: 2800000, guid: 014c9ce4090656c38659072079d9e07d, type: 3}
+    gripX: 46
+    gripY: 52
+  - texture: {fileID: 2800000, guid: 62b4f3848f6952d59725a939f227dd3e, type: 3}
+    gripX: 49
+    gripY: 9
+  - texture: {fileID: 2800000, guid: 0551eeec5a0054ea8470a352aaefddbe, type: 3}
+    gripX: 56
+    gripY: 30
+  - texture: {fileID: 2800000, guid: 046ff9105cb7567281cc3f8856b91629, type: 3}
+    gripX: 50
+    gripY: 48
+  - texture: {fileID: 2800000, guid: 21ad8a22fff35030a821180b0546fdb3, type: 3}
+    gripX: 47
+    gripY: 67
+  - texture: {fileID: 2800000, guid: ab34730aea265bb78e7b10aa2a9b6b0b, type: 3}
+    gripX: 46
+    gripY: 53
+  - texture: {fileID: 2800000, guid: bf03a6239dd35d76adc17e5fc48a341f, type: 3}
+    gripX: 57
+    gripY: 54
+  - texture: {fileID: 2800000, guid: 6baf6cf539df555ea097b66eda49c8b7, type: 3}
+    gripX: 59
+    gripY: 48
+  - texture: {fileID: 2800000, guid: 96e040a144c15a3dbb8bf86e23d4ebd3, type: 3}
+    gripX: 62
+    gripY: 43
+  - texture: {fileID: 2800000, guid: 2e6309e6b6f9580cbd3ad095a0da9aec, type: 3}
+    gripX: 33
+    gripY: 39
+  - texture: {fileID: 2800000, guid: 1aa4df73c0e1500db0db9563304bd7c1, type: 3}
+    gripX: 24
+    gripY: 45
+  - texture: {fileID: 2800000, guid: a0acef1c04cf52e383a4b3adbea90454, type: 3}
+    gripX: 53
+    gripY: 54
+  - texture: {fileID: 2800000, guid: 3ce89702cd2a553dbd5bf789ca308144, type: 3}
+    gripX: 58
+    gripY: 54
+  - texture: {fileID: 2800000, guid: fb9469d0adc057d9864dd2dbd7b81805, type: 3}
+    gripX: 38
+    gripY: 44
+  - texture: {fileID: 2800000, guid: f88b319290f55fd58cca51d30ef46f74, type: 3}
+    gripX: 59
+    gripY: 40
+  - texture: {fileID: 2800000, guid: 666ec2d55c2f5bdaaa601cdc57e70587, type: 3}
+    gripX: 60
+    gripY: 42
+  - texture: {fileID: 2800000, guid: 526b691abe88552595dec4dd35b7fa9f, type: 3}
+    gripX: 73
+    gripY: 43
+  - texture: {fileID: 2800000, guid: f516128a12c0537691ff187fd8b95c53, type: 3}
+    gripX: 52
+    gripY: 45
+  - texture: {fileID: 2800000, guid: c009b00418625c669d4ec64004d2689f, type: 3}
+    gripX: 54
+    gripY: 53
+  - texture: {fileID: 2800000, guid: ff73146860825ea1a1bf31c6a69f1b84, type: 3}
+    gripX: 53
+    gripY: 19
+  - texture: {fileID: 2800000, guid: d1d6bb58cb975bb89d709ce45c178212, type: 3}
+    gripX: 62
+    gripY: 23
+  - texture: {fileID: 2800000, guid: 6203c2e9ddf95beeaa29086411bd25a5, type: 3}
+    gripX: 61
+    gripY: 55
+  - texture: {fileID: 2800000, guid: 26391d5473625ba89badd70e83c196e6, type: 3}
+    gripX: 63
+    gripY: 65
+  - texture: {fileID: 2800000, guid: 7770f3120d135838b2c2897c6ab83cf3, type: 3}
+    gripX: 55
+    gripY: 51
+  - texture: {fileID: 2800000, guid: 2a6733890c0a5e68a5c0da89f3051ed2, type: 3}
+    gripX: 56
+    gripY: 52
+  - texture: {fileID: 2800000, guid: c53cd9bb4df5541e9db94fdbeaa849e5, type: 3}
+    gripX: 65
+    gripY: 46
+  - texture: {fileID: 2800000, guid: 4e58792ec3575cae9b01c2740e5ad601, type: 3}
+    gripX: 57
+    gripY: 44
+  - texture: {fileID: 2800000, guid: 7732bdbdc6125dceae2b9683a16da1ff, type: 3}
+    gripX: 31
+    gripY: 46
+  - texture: {fileID: 2800000, guid: a79edf89486d500bbb0815bc9cea7250, type: 3}
+    gripX: 25
+    gripY: 44
+  - texture: {fileID: 2800000, guid: 5a670054cab35082a5dad3b08caa6289, type: 3}
+    gripX: 54
+    gripY: 52
+  - texture: {fileID: 2800000, guid: 0817f7121d315019b2c104463f15588f, type: 3}
+    gripX: 29
+    gripY: 53
+  - texture: {fileID: 2800000, guid: c0cb8ebc9fff52c09fbd2add92887267, type: 3}
+    gripX: 35
+    gripY: 45
+  - texture: {fileID: 2800000, guid: e663a5c2f24b5b6da951046103c97523, type: 3}
+    gripX: 55
+    gripY: 43
+  - texture: {fileID: 2800000, guid: 3642633b14f15d4baca3304828e2447d, type: 3}
+    gripX: 60
+    gripY: 45
+  - texture: {fileID: 2800000, guid: 469d3e28f21c5706829141c6a95e4aa5, type: 3}
+    gripX: 68
+    gripY: 43
+  - texture: {fileID: 2800000, guid: 6b7be84882135c15bbea65e0e937bca2, type: 3}
+    gripX: 57
+    gripY: 53
+  - texture: {fileID: 2800000, guid: cd76da0b45dc5ee5a1887d268b9bca65, type: 3}
+    gripX: 56
+    gripY: 52
+  - texture: {fileID: 2800000, guid: fb35c43ba2f753a69abd5ea4ef995890, type: 3}
+    gripX: 55
+    gripY: 11
+  - texture: {fileID: 2800000, guid: c621d34297b9501f94b5e5751262e28e, type: 3}
+    gripX: 50
+    gripY: 10
+  - texture: {fileID: 2800000, guid: b7babd91cdae574ea4a6c5f2776bf95d, type: 3}
+    gripX: 38
+    gripY: 53
+  - texture: {fileID: 2800000, guid: d7afafd99a5154a0a7318f5dfb2f2847, type: 3}
+    gripX: 40
+    gripY: 64
+  - texture: {fileID: 2800000, guid: 32b008e56639514a9555b1deaaeecde0, type: 3}
+    gripX: 55
+    gripY: 50
