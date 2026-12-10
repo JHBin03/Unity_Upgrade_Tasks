@@ -34,15 +34,15 @@ internal sealed class DungeonRushAttackAnimation
     {
         grip = default;
         DungeonRushCombat combat = run.Combat;
-        if (!combat.IsSwinging || combat.SwingTime >= combat.PoseEndTime ||
-            (run.IsPlayerRunning && combat.SwingTime >= combat.CutEndTime + 0.05f))
+        if (!combat.IsSwinging)
             return false;
 
         int row = (int)run.PlayerFacing;
         bool mirror = row >= (int)DungeonRushFacing.UpLeft;
         int artDirection = mirror ? 8 - row : row;
         int pose = SelectPose(combat);
-        var frame = frames[(artDirection * AttackCount + (int)combat.Attack) * PoseCount + pose];
+        int attack = combat.IsHammer ? (int)DungeonRushAttack.Overhead : (int)combat.Attack;
+        var frame = frames[(artDirection * AttackCount + attack) * PoseCount + pose];
         if (frame.Sprite == null)
             return false;
 
@@ -68,6 +68,6 @@ internal sealed class DungeonRushAttackAnimation
     public void Dispose()
     {
         foreach (var frame in frames)
-            Object.Destroy(frame.Sprite);
+            DungeonRushWorldView.DestroyOwned(frame.Sprite);
     }
 }

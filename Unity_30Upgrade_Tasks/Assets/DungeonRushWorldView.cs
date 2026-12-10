@@ -1,8 +1,8 @@
-using System.Collections.Generic;
+﻿using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.Tilemaps;
 
-internal sealed class DungeonRushWorldView
+internal sealed partial class DungeonRushWorldView
 {
     public const float ViewWidth = 800f;
     public const float ViewHeight = 450f;
@@ -19,14 +19,15 @@ internal sealed class DungeonRushWorldView
     private readonly GameObject root = new("Dungeon Rush World");
     private readonly Sprite squareSprite;
     private readonly SpriteRenderer player;
-    private readonly DungeonRushSwordView swordView;
+    private DungeonRushSwordView swordView;
+    private DungeonRushSword displayedWeapon;
+    private readonly DungeonRushAttackArt attackArt;
     private readonly AudioSource swingAudio;
+    private readonly DungeonRushHitView hitView;
     private readonly Sprite[,] playerFrames;
-    private readonly List<(SpriteRenderer Body, SpriteRenderer Health)> enemyViews = new();
+    private readonly DungeonRushEnemyView enemyView;
     private readonly List<Object> forestAssets = new();
 
-    private static readonly Color32 EnemyColor = new(220, 85, 76, 255);
-    private static readonly Color32 EnemyHealthColor = new(255, 190, 177, 255);
     private static readonly Color32 HurtPlayerColor = new(255, 215, 192, 255);
     private static readonly Color32 DodgingPlayerColor = new(179, 237, 255, 255);
 
@@ -34,6 +35,8 @@ internal sealed class DungeonRushWorldView
         Texture2D forestGroundAtlas, Texture2D forestPropAtlas, DungeonRushSword sword, DungeonRushAttackArt attackArt)
     {
         this.camera = camera;
+        this.attackArt = attackArt;
+        displayedWeapon = sword;
         camera.orthographic = true;
         camera.orthographicSize = ViewHeight / 2f;
         camera.aspect = ViewWidth / ViewHeight;
@@ -44,22 +47,48 @@ internal sealed class DungeonRushWorldView
         squareSprite = Sprite.Create(white, new Rect(0f, 0f, white.width, white.height),
             new Vector2(0.5f, 0.5f), white.width);
 
+        forestRoot.transform.SetParent(root.transform, false);
+        villageRoot.transform.SetParent(root.transform, false);
+        CreateVillage();
+        CreateMessengerViews();
+        CreateGroveViews();
+        CreateMineViews();
+        CreateCitadelViews();
+        MinePiece(0, "Keepsake family", DungeonRushRun.KeepsakeKeeper + Vector2.up * 18, new(24, 38), new Color32(159, 187, 222, 255), 3000);
+        MinePiece(0, "Keepsake family face", DungeonRushRun.KeepsakeKeeper + Vector2.up * 45, new(19, 19), new Color32(234, 193, 150, 255), 3001, true);
+        MinePiece(0, "Keepsake family hair", DungeonRushRun.KeepsakeKeeper + Vector2.up * 55, new(25, 10), new Color32(82, 58, 47, 255), 3002, true);
+        foreach (var clue in DungeonRushRun.KeepsakeClues) MinePiece(1, "Keepsake clue", clue, new(22, 14), new Color32(246, 214, 133, 255), 3000);
+        MinePiece(1, "Keepsake chest", DungeonRushRun.Keepsake, new(33, 24), new Color32(171, 118, 71, 255), 3000);
         if (forestGroundAtlas != null)
             CreateForestGround(forestGroundAtlas);
         if (forestPropAtlas != null)
             CreateForestProps(forestPropAtlas);
+        var returnGate = CreateRenderer("Village return gate", squareSprite, new Color32(214, 185, 115, 255), -9990);
+        returnGate.transform.SetParent(forestRoot.transform, false);
+        returnGate.transform.position = DungeonRushVillage.ForestGate;
+        returnGate.transform.localScale = new Vector3(48, 78, 1);
 
         playerFrames = CreatePlayerFrames(playerSpriteSheet);
         player = CreateRenderer("Player", playerFrames[(int)DungeonRushFacing.Down, 0], Color.white, 3);
 
-        if (sword != null && sword.BladeTexture != null)
+        if (sword != null)
             swordView = new DungeonRushSwordView(root.transform, sword, attackArt);
         swingAudio = root.AddComponent<AudioSource>();
         swingAudio.playOnAwake = false;
+        hitView = new DungeonRushHitView(root.transform, squareSprite);
+        enemyView = new DungeonRushEnemyView(root.transform, squareSprite);
     }
 
     public void Draw(DungeonRushRun run)
     {
+        forestRoot.SetActive(!run.InCitadel && !run.InVillage && !run.InGrove && !run.InMine);
+        villageRoot.SetActive(run.InVillage && !run.InGrove);
+        DrawGroveViews(run);
+        DrawMineViews(run);
+        DrawCitadelViews(run);
+        DrawMessengerViews(run);
+        DrawRewardWave(run);
+        hitView.Draw(run.HitFeedback);
         FollowPlayer(run.PlayerPosition);
 
         player.transform.position = run.PlayerPosition;
@@ -73,34 +102,16 @@ internal sealed class DungeonRushWorldView
         player.transform.localScale = Vector3.one;
         if (run.IsPlayerRolling)
             DrawRoll(run);
+        if (displayedWeapon != run.EquippedSword)
+        {
+            swordView?.Dispose();
+            displayedWeapon = run.EquippedSword;
+            swordView = displayedWeapon != null
+                ? new DungeonRushSwordView(root.transform, displayedWeapon, attackArt) : null;
+        }
         swordView?.Draw(run, player);
 
-        const float enemyRadius = DungeonRushEnemies.EnemyRadius;
-        const float enemySize = 2f * enemyRadius;
-        int enemyCount = run.Enemies.Count;
-        while (enemyViews.Count < enemyCount)
-        {
-            SpriteRenderer body = CreateRenderer("Enemy", squareSprite, EnemyColor, 2);
-            body.transform.localScale = new Vector3(enemySize, enemySize, 1f);
-            enemyViews.Add((body, CreateRenderer("Enemy Health", squareSprite, EnemyHealthColor, 4)));
-        }
-
-        for (int i = 0; i < enemyViews.Count; i++)
-        {
-            var (body, health) = enemyViews[i];
-            body.enabled = health.enabled = i < enemyCount;
-            if (!body.enabled)
-                continue;
-
-            var enemy = run.Enemies[i];
-            float healthWidth = enemySize * enemy.Health / (run.Wave + 1);
-            body.transform.position = enemy.Position;
-            body.color = enemy.HitFlash > 0f ? new Color32(255, 237, 192, 255) : EnemyColor;
-            body.sortingOrder = GetDepthOrder(enemy.Position.y) + 1;
-            health.sortingOrder = body.sortingOrder + 1;
-            health.transform.position = enemy.Position + new Vector2(-enemyRadius + healthWidth / 2f, 16.5f);
-            health.transform.localScale = new Vector3(healthWidth, 3f, 1f);
-        }
+        enemyView.Draw(run);
     }
 
     private void DrawRoll(DungeonRushRun run)
@@ -116,11 +127,18 @@ internal sealed class DungeonRushWorldView
         player.transform.localScale = new Vector3(scale, scale, 1f);
     }
 
-    public void PlaySwing(AudioClip clip)
+    public void PlaySwing(AudioClip clip, float pitch = 1f)
     {
+        swingAudio.pitch = pitch;
         if (clip != null)
-            swingAudio.PlayOneShot(clip, 0.7f);
+            swingAudio.PlayOneShot(clip, 0.14f * DungeonRushAudio.EffectsVolume);
     }
+
+    public void StopActionAudio()
+    {
+        swingAudio.Stop(); hitView.StopAudio();
+    }
+    public void PlayHit(bool finisher) => hitView.PlayHit(finisher);
 
     public static float GetScreenScale()
     {
@@ -146,13 +164,22 @@ internal sealed class DungeonRushWorldView
 
     public void Dispose()
     {
-        Object.Destroy(root);
-        Object.Destroy(squareSprite);
+        enemyView.Dispose();
+        hitView.Dispose();
+        DestroyOwned(squareSprite);
         swordView?.Dispose();
         foreach (Object asset in forestAssets)
-            Object.Destroy(asset);
+            DestroyOwned(asset);
         foreach (Sprite frame in playerFrames)
-            Object.Destroy(frame);
+            DestroyOwned(frame);
+        DestroyOwned(root);
+    }
+
+    internal static void DestroyOwned(Object asset)
+    {
+        if (asset == null) return;
+        if (Application.isPlaying) Object.Destroy(asset);
+        else Object.DestroyImmediate(asset);
     }
 
     private SpriteRenderer CreateRenderer(string name, Sprite sprite, Color color, int order)
@@ -207,7 +234,7 @@ internal sealed class DungeonRushWorldView
         Rect map = DungeonRushMovement.MapBounds;
 
         GameObject grid = new("Forest Grid");
-        grid.transform.SetParent(root.transform, false);
+        grid.transform.SetParent(forestRoot.transform, false);
         grid.transform.localPosition = map.min;
         grid.AddComponent<Grid>().cellSize = new Vector3(tileSize, tileSize, 1f);
         GameObject ground = new("Forest Ground");
@@ -273,6 +300,7 @@ internal sealed class DungeonRushWorldView
         {
             SpriteRenderer view = CreateRenderer(prop.Kind.ToString(), sprites[(int)prop.Kind],
                 Color.white, GetDepthOrder(prop.Position.y));
+            view.transform.SetParent(forestRoot.transform, false);
             view.transform.position = prop.Position;
             view.flipX = prop.Flip;
         }

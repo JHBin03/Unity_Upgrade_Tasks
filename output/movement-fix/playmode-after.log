@@ -1,0 +1,650 @@
+VBCSCompilerPreWarmer: pre-warm launched (dotnet PID 12520)
+VBCSCompiler prewarm took 7.34 ms
+[Licensing::Module] Trying to connect to existing licensing client channel...
+Built from '6000.6/respin/6000.6.0f1-fa21a270ab12' branch; Version is '6000.6.0f1 (f7f8ed4d1e24) revision 16251117'; Using compiler version '194234433'; Build Type 'Release'
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-User" at "2026-12-10T11:27:17.4339185Z"
+OS: 'Windows 11  (10.0.26300) Core' Language: 'ko' Physical Memory: 32373 MB
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
+System  architecture: x64
+Process architecture: x64
+Date: 2026-12-10T11:27:17Z
+[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 6768, path: "C:/Program Files/Unity Hub/UnityLicensingClient_V1/Unity.Licensing.Client.exe")
+[Licensing::Module] LicensingClient has failed validation; ignoring
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.18.3+d7ffd15
+  Session Id:              dbd7693ffca243d8878555dcd73228a3
+  Correlation Id:          20ec74d327012bc7cbc70eca29f01f80
+  External correlation Id: 7853289629184797435
+  Machine Id:              yTyYS/Af4XYvkLFgNjJIFNoHVqg=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-User" (connect: 0.00s, validation: 0.00s, handshake: 0.05s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-User-notifications" at "2026-12-10T11:27:17.4850589Z"
+[Licensing::Module] Error: Access token is unavailable; failed to update
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: 14569798538612-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+[Licensing::Client] Successfully updated license, isAsync: True, time: 0.00
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] Licensing Background thread has ended after 0.06s
+
+COMMAND LINE ARGUMENTS:
+C:\Program Files\Unity\Hub\Editor\6000.6.0f1\Editor\Unity.exe
+-batchmode
+-projectPath
+C:/WorkSpace/GPT/Unity_Upgrade_Tasks/Unity_30Upgrade_Tasks
+-executeMethod
+DungeonRushMovementChecks.Run
+-logFile
+C:/WorkSpace/GPT/Unity_Upgrade_Tasks/output/movement-fix/playmode-after.log
+Successfully changed project path to: C:/WorkSpace/GPT/Unity_Upgrade_Tasks/Unity_30Upgrade_Tasks
+C:/WorkSpace/GPT/Unity_Upgrade_Tasks/Unity_30Upgrade_Tasks
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-temp-allocator-size-gfx=262144"
+    "memorysetup-remapper-allocator-initial-capacity=32768"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-main-allocator-mimalloc-enabled=1"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+Logging is directed to a specific file, skipping project log.
+Player connection [24572]  Target information:
+
+Player connection [24572]  * "[IP] 192.168.0.7 [Port] 55504 [Flags] 2 [Guid] 2788154624 [EditorId] 2788154624 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-7I8PQ2V) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [24572]  * "[IP] 25.10.239.117 [Port] 55504 [Flags] 2 [Guid] 2788154624 [EditorId] 2788154624 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-7I8PQ2V) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [24572]  * "[IP] 26.24.21.135 [Port] 55504 [Flags] 2 [Guid] 2788154624 [EditorId] 2788154624 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-7I8PQ2V) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [24572] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [24572] Host joined alternative multi-casting on [225.0.0.222:34997]...
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+[Package Manager] Connected to IPC stream "Upm-6720" after 0.2 seconds.
+[Licensing::Client] Successfully resolved entitlement details
+Library Redirect Path: Library/
+Launching Unity Data Store - C:/Program Files/Unity/Hub/Editor/6000.6.0f1/Editor/Data/Tools/Unity.DataStore.exe 
+Unity Data Store artifact dir = Library/DataStore, working dir = C:/WorkSpace/GPT/Unity_Upgrade_Tasks/Unity_30Upgrade_Tasks[Physics::Module] Selected backend.
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+Unity Data Store running and initialised
+Initialize engine version: 6000.6.0f1 (f7f8ed4d1e24)
+[EntityIdStore] init: VM path (explicit commit), pageSize=4096, blockCount=1048576, entitiesPerBlock=256, slots reserved=4294967296 bytes
+[Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/6000.6.0f1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path C:/WorkSpace/GPT/Unity_Upgrade_Tasks/Unity_30Upgrade_Tasks/Assets
+GfxDevice: creating device client; kGfxThreadingModeNonThreaded
+d3d12: failed to query info queue interface (0x80004002).
+Direct3D:
+    Version:         Direct3D 12 [level 12.2]
+    Renderer:        NVIDIA GeForce RTX 4060 Ti (ID=0x2803)
+    Vendor:          NVIDIA
+    VRAM:            7949 MB
+    App VRAM Budget: 7181 MB
+    Driver:          32.0.16.1088
+Initialize mono
+Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/6000.6.0f1/Editor/Data/Managed'
+Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/6000.6.0f1/Editor/Data/BCLExtensions/runtime/netstandard2.1'
+Mono path[2] = 'C:/Program Files/Unity/Hub/Editor/6000.6.0f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'C:/Program Files/Unity/Hub/Editor/6000.6.0f1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56720
+CodeReloadManager initialized
+ImportWorker Server TCP listen port: 0
+AcceleratorClientConnectionCallback - disconnected - :0
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.6.0f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+[Licensing::Client] Successfully resolved entitlement details
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.6.0f1/Editor/Data/PlaybackEngines/AndroidPlayer/UnityEditor.Android.Extensions.dll
+Registered in 0.004224 seconds.
+Native extension for Android target not found
+Native extension for WindowsStandalone target not found
+Package Manager log level set to [2]
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  0.551 seconds
+Domain Reload Profiling: 1026ms
+	BeginReloadAssembly (135ms)
+		CreateAndSetChildDomain (18ms)
+	RebuildCommonClasses (4ms)
+	RebuildNativeTypeToScriptingClass (13ms)
+	initialDomainReloadingComplete (58ms)
+	LoadAllAssembliesAndSetupDomain (264ms)
+		LoadAssemblies (115ms)
+		TypeCache.Refresh (178ms)
+			TypeCache.ScanAssembly (166ms)
+		AnalyzeDomain (1ms)
+	FinalizeReload (552ms)
+		SetupLoadedEditorAssemblies (0ms)
+			InitializePlatformSupportModulesInManaged (8ms)
+			BeforeProcessingInitializeOnLoad (78ms)
+			ProcessInitializeOnLoadAttributes (86ms)
+			ProcessInitializeOnLoadMethodAttributes (210ms)
+[Licensing::Client] Successfully resolved entitlement details
+Application.AssetDatabase Initial Refresh Start
+[Package Manager] Restoring resolved packages state from cache
+[Licensing::Client] Successfully resolved entitlement details
+[Package Manager] Registered 76 packages:
+  Packages from [https://packages.unity.com]:
+    com.unity.2d.animation@16.0.0 (location: C:\WorkSpace\GPT\Unity_Upgrade_Tasks\Unity_30Upgrade_Tasks\Library\PackageCache\com.unity.2d.animation@147f6a6d9e7f)
+    com.unity.2d.aseprite@6.0.0 (location: C:\WorkSpace\GPT\Unity_Upgrade_Tasks\Unity_30Upgrade_Tasks\Library\PackageCache\com.unity.2d.aseprite@ab909e3e9b5f)
+    com.unity.2d.psdimporter@15.0.0 (location: C:\WorkSpace\GPT\Unity_Upgrade_Tasks\Unity_30Upgrade_Tasks\Library\PackageCache\com.unity.2d.psdimporter@3ef8178676f6)
+    com.unity.2d.spriteshape@16.0.0 (location: C:\WorkSpace\GPT\Unity_Upgrade_Tasks\Unity_30Upgrade_Tasks\Library\PackageCache\com.unity.2d.spriteshape@42798c9d35d3)
+    com.unity.2d.tilemap.extras@9.0.0 (location: C:\WorkSpace\GPT\Unity_Upgrade_Tasks\Unity_30Upgrade_Tasks\Library\PackageCache\com.unity.2d.tilemap.extras@598e8b65eaae)
+    com.unity.2d.tooling@4.0.0 (location: C:\WorkSpace\GPT\Unity_Upgrade_Tasks\Unity_30Upgrade_Tasks\Library\PackageCache\com.unity.2d.tooling@92c2769ac09c)
+    com.unity.ai.assistant@2.23.0-pre.1 (location: C:\WorkSpace\GPT\Unity_Upgrade_Tasks\Unity_30Upgrade_Tasks\Library\PackageCache\com.unity.ai.assistant@43cad7a9f577)
+    com.unity.ai.inference@2.6.1 (location: C:\WorkSpace\GPT\Unity_Upgrade_Tasks\Unity_30Upgrade_Tasks\Library\PackageCache\com.unity.ai.inference@9a123aee5df7)
+    com.unity.collab-proxy@2.13.6 (location: C:\WorkSpace\GPT\Unity_Upgrade_Tasks\Unity_30Upgrade_Tasks\Library\PackageCache\com.unity.collab-proxy@4628d2ba6ea4)
+    com.unity.ide.rider@3.0.38 (location: C:\WorkSpace\GPT\Unity_Upgrade_Tasks\Unity_30Upgrade_Tasks\Library\PackageCache\com.unity.ide.rider@1f60b3138684)
+    com.unity.ide.visualstudio@2.0.26 (location: C:\WorkSpace\GPT\Unity_Upgrade_Tasks\Unity_30Upgrade_Tasks\Library\PackageCache\com.unity.ide.visualstudio@a99d56dec63f)
+    com.unity.inputsystem@1.20.0 (location: C:\WorkSpace\GPT\Unity_Upgrade_Tasks\Unity_30Upgrade_Tasks\Library\PackageCache\com.unity.inputsystem@7a4e1a2a8194)
+    com.unity.learn.iet-framework@6.0.7 (location: C:\WorkSpace\GPT\Unity_Upgrade_Tasks\Unity_30Upgrade_Tasks\Library\PackageCache\com.unity.learn.iet-framework@96330db47073)
+    com.unity.pipeline@1.0.1 (location: C:\WorkSpace\GPT\Unity_Upgrade_Tasks\Unity_30Upgrade_Tasks\Library\PackageCache\com.unity.pipeline@c0af79690db1)
+    com.unity.visualscripting@1.9.12 (location: C:\WorkSpace\GPT\Unity_Upgrade_Tasks\Unity_30Upgrade_Tasks\Library\PackageCache\com.unity.visualscripting@4edfcc09512f)
+    com.unity.nuget.mono-cecil@1.11.6 (location: C:\WorkSpace\GPT\Unity_Upgrade_Tasks\Unity_30Upgrade_Tasks\Library\PackageCache\com.unity.nuget.mono-cecil@ecb9724e46ff)
+    com.unity.nuget.newtonsoft-json@3.2.2 (location: C:\WorkSpace\GPT\Unity_Upgrade_Tasks\Unity_30Upgrade_Tasks\Library\PackageCache\com.unity.nuget.newtonsoft-json@4dfd81071c64)
+    com.unity.settings-manager@2.1.1 (location: C:\WorkSpace\GPT\Unity_Upgrade_Tasks\Unity_30Upgrade_Tasks\Library\PackageCache\com.unity.settings-manager@0b8638c5ce86)
+    com.unity.dt.app-ui@2.1.11 (location: C:\WorkSpace\GPT\Unity_Upgrade_Tasks\Unity_30Upgrade_Tasks\Library\PackageCache\com.unity.dt.app-ui@cd5609b130ce)
+    com.unity.2d.common@15.0.0 (location: C:\WorkSpace\GPT\Unity_Upgrade_Tasks\Unity_30Upgrade_Tasks\Library\PackageCache\com.unity.2d.common@b779c433ed47)
+    com.unity.searcher@4.9.5 (location: C:\WorkSpace\GPT\Unity_Upgrade_Tasks\Unity_30Upgrade_Tasks\Library\PackageCache\com.unity.searcher@a463122f2c00)
+    com.unity.profiling.core@1.0.3 (location: C:\WorkSpace\GPT\Unity_Upgrade_Tasks\Unity_30Upgrade_Tasks\Library\PackageCache\com.unity.profiling.core@8a49f7027d06)
+  Built-in packages:
+    com.unity.2d.sprite@1.0.0 (location: C:\WorkSpace\GPT\Unity_Upgrade_Tasks\Unity_30Upgrade_Tasks\Library\PackageCache\com.unity.2d.sprite@947350d67f82)
+    com.unity.2d.tilemap@1.0.0 (location: C:\WorkSpace\GPT\Unity_Upgrade_Tasks\Unity_30Upgrade_Tasks\Library\PackageCache\com.unity.2d.tilemap@639ca1d99254)
+    com.unity.render-pipelines.universal@17.6.0 (location: C:\WorkSpace\GPT\Unity_Upgrade_Tasks\Unity_30Upgrade_Tasks\Library\PackageCache\com.unity.render-pipelines.universal@8457e85b8184)
+    com.unity.test-framework@1.8.0 (location: C:\WorkSpace\GPT\Unity_Upgrade_Tasks\Unity_30Upgrade_Tasks\Library\PackageCache\com.unity.test-framework@7a3849e09bd0)
+    com.unity.timeline@6.6.0 (location: C:\WorkSpace\GPT\Unity_Upgrade_Tasks\Unity_30Upgrade_Tasks\Library\PackageCache\com.unity.timeline@281d5f7e7d7d)
+    com.unity.ugui@2.6.0 (location: C:\WorkSpace\GPT\Unity_Upgrade_Tasks\Unity_30Upgrade_Tasks\Library\PackageCache\com.unity.ugui@23caec89ae27)
+    com.unity.modules.accessibility@1.0.0 (location: C:\WorkSpace\GPT\Unity_Upgrade_Tasks\Unity_30Upgrade_Tasks\Library\PackageCache\com.unity.modules.accessibility)
+    com.unity.modules.adaptiveperformance@1.0.0 (location: C:\WorkSpace\GPT\Unity_Upgrade_Tasks\Unity_30Upgrade_Tasks\Library\PackageCache\com.unity.modules.adaptiveperformance)
+    com.unity.modules.ai@1.0.0 (location: C:\WorkSpace\GPT\Unity_Upgrade_Tasks\Unity_30Upgrade_Tasks\Library\PackageCache\com.unity.modules.ai)
+    com.unity.modules.androidjni@1.0.0 (location: C:\WorkSpace\GPT\Unity_Upgrade_Tasks\Unity_30Upgrade_Tasks\Library\PackageCache\com.unity.modules.androidjni)
+    com.unity.modules.animation@1.0.0 (location: C:\WorkSpace\GPT\Unity_Upgrade_Tasks\Unity_30Upgrade_Tasks\Library\PackageCache\com.unity.modules.animation)
+    com.unity.modules.assetbundle@1.0.0 (location: C:\WorkSpace\GPT\Unity_Upgrade_Tasks\Unity_30Upgrade_Tasks\Library\PackageCache\com.unity.modules.assetbundle)
+    com.unity.modules.audio@1.0.0 (location: C:\WorkSpace\GPT\Unity_Upgrade_Tasks\Unity_30Upgrade_Tasks\Library\PackageCache\com.unity.modules.audio)
+    com.unity.modules.cloth@1.0.0 (location: C:\WorkSpace\GPT\Unity_Upgrade_Tasks\Unity_30Upgrade_Tasks\Library\PackageCache\com.unity.modules.cloth)
+    com.unity.modules.director@1.0.0 (location: C:\WorkSpace\GPT\Unity_Upgrade_Tasks\Unity_30Upgrade_Tasks\Library\PackageCache\com.unity.modules.director)
+    com.unity.modules.imageconversion@1.0.0 (location: C:\WorkSpace\GPT\Unity_Upgrade_Tasks\Unity_30Upgrade_Tasks\Library\PackageCache\com.unity.modules.imageconversion)
+    com.unity.modules.imgui@1.0.0 (location: C:\WorkSpace\GPT\Unity_Upgrade_Tasks\Unity_30Upgrade_Tasks\Library\PackageCache\com.unity.modules.imgui)
+    com.unity.modules.jsonserialize@1.0.0 (location: C:\WorkSpace\GPT\Unity_Upgrade_Tasks\Unity_30Upgrade_Tasks\Library\PackageCache\com.unity.modules.jsonserialize)
+    com.unity.modules.particlesystem@1.0.0 (location: C:\WorkSpace\GPT\Unity_Upgrade_Tasks\Unity_30Upgrade_Tasks\Library\PackageCache\com.unity.modules.particlesystem)
+    com.unity.modules.physics@1.0.0 (location: C:\WorkSpace\GPT\Unity_Upgrade_Tasks\Unity_30Upgrade_Tasks\Library\PackageCache\com.unity.modules.physics)
+    com.unity.modules.physics2d@1.0.0 (location: C:\WorkSpace\GPT\Unity_Upgrade_Tasks\Unity_30Upgrade_Tasks\Library\PackageCache\com.unity.modules.physics2d)
+    com.unity.modules.physicscore2d@1.0.0 (location: C:\WorkSpace\GPT\Unity_Upgrade_Tasks\Unity_30Upgrade_Tasks\Library\PackageCache\com.unity.modules.physicscore2d)
+    com.unity.modules.screencapture@1.0.0 (location: C:\WorkSpace\GPT\Unity_Upgrade_Tasks\Unity_30Upgrade_Tasks\Library\PackageCache\com.unity.modules.screencapture)
+    com.unity.modules.terrain@1.0.0 (location: C:\WorkSpace\GPT\Unity_Upgrade_Tasks\Unity_30Upgrade_Tasks\Library\PackageCache\com.unity.modules.terrain)
+    com.unity.modules.terrainphysics@1.0.0 (location: C:\WorkSpace\GPT\Unity_Upgrade_Tasks\Unity_30Upgrade_Tasks\Library\PackageCache\com.unity.modules.terrainphysics)
+    com.unity.modules.tetgen@1.0.0 (location: C:\WorkSpace\GPT\Unity_Upgrade_Tasks\Unity_30Upgrade_Tasks\Library\PackageCache\com.unity.modules.tetgen)
+    com.unity.modules.tilemap@1.0.0 (location: C:\WorkSpace\GPT\Unity_Upgrade_Tasks\Unity_30Upgrade_Tasks\Library\PackageCache\com.unity.modules.tilemap)
+    com.unity.modules.timelinefoundation@1.0.0 (location: C:\WorkSpace\GPT\Unity_Upgrade_Tasks\Unity_30Upgrade_Tasks\Library\PackageCache\com.unity.modules.timelinefoundation)
+    com.unity.modules.ui@1.0.0 (location: C:\WorkSpace\GPT\Unity_Upgrade_Tasks\Unity_30Upgrade_Tasks\Library\PackageCache\com.unity.modules.ui)
+    com.unity.modules.uielements@1.0.0 (location: C:\WorkSpace\GPT\Unity_Upgrade_Tasks\Unity_30Upgrade_Tasks\Library\PackageCache\com.unity.modules.uielements)
+    com.unity.modules.umbra@1.0.0 (location: C:\WorkSpace\GPT\Unity_Upgrade_Tasks\Unity_30Upgrade_Tasks\Library\PackageCache\com.unity.modules.umbra)
+    com.unity.modules.unityanalytics@1.0.0 (location: C:\WorkSpace\GPT\Unity_Upgrade_Tasks\Unity_30Upgrade_Tasks\Library\PackageCache\com.unity.modules.unityanalytics)
+    com.unity.modules.unitywebrequest@1.0.0 (location: C:\WorkSpace\GPT\Unity_Upgrade_Tasks\Unity_30Upgrade_Tasks\Library\PackageCache\com.unity.modules.unitywebrequest)
+    com.unity.modules.unitywebrequestassetbundle@1.0.0 (location: C:\WorkSpace\GPT\Unity_Upgrade_Tasks\Unity_30Upgrade_Tasks\Library\PackageCache\com.unity.modules.unitywebrequestassetbundle)
+    com.unity.modules.unitywebrequestaudio@1.0.0 (location: C:\WorkSpace\GPT\Unity_Upgrade_Tasks\Unity_30Upgrade_Tasks\Library\PackageCache\com.unity.modules.unitywebrequestaudio)
+    com.unity.modules.unitywebrequesttexture@1.0.0 (location: C:\WorkSpace\GPT\Unity_Upgrade_Tasks\Unity_30Upgrade_Tasks\Library\PackageCache\com.unity.modules.unitywebrequesttexture)
+    com.unity.modules.unitywebrequestwww@1.0.0 (location: C:\WorkSpace\GPT\Unity_Upgrade_Tasks\Unity_30Upgrade_Tasks\Library\PackageCache\com.unity.modules.unitywebrequestwww)
+    com.unity.modules.vectorgraphics@1.0.0 (location: C:\WorkSpace\GPT\Unity_Upgrade_Tasks\Unity_30Upgrade_Tasks\Library\PackageCache\com.unity.modules.vectorgraphics)
+    com.unity.modules.vehicles@1.0.0 (location: C:\WorkSpace\GPT\Unity_Upgrade_Tasks\Unity_30Upgrade_Tasks\Library\PackageCache\com.unity.modules.vehicles)
+    com.unity.modules.video@1.0.0 (location: C:\WorkSpace\GPT\Unity_Upgrade_Tasks\Unity_30Upgrade_Tasks\Library\PackageCache\com.unity.modules.video)
+    com.unity.modules.wind@1.0.0 (location: C:\WorkSpace\GPT\Unity_Upgrade_Tasks\Unity_30Upgrade_Tasks\Library\PackageCache\com.unity.modules.wind)
+    com.unity.modules.xr@1.0.0 (location: C:\WorkSpace\GPT\Unity_Upgrade_Tasks\Unity_30Upgrade_Tasks\Library\PackageCache\com.unity.modules.xr)
+    com.unity.modules.subsystems@1.0.0 (location: C:\WorkSpace\GPT\Unity_Upgrade_Tasks\Unity_30Upgrade_Tasks\Library\PackageCache\com.unity.modules.subsystems)
+    com.unity.modules.hierarchycore@1.0.0 (location: C:\WorkSpace\GPT\Unity_Upgrade_Tasks\Unity_30Upgrade_Tasks\Library\PackageCache\com.unity.modules.hierarchycore)
+    com.unity.ext.nunit@2.1.0 (location: C:\WorkSpace\GPT\Unity_Upgrade_Tasks\Unity_30Upgrade_Tasks\Library\PackageCache\com.unity.ext.nunit@0198eae3b53e)
+    com.unity.render-pipelines.core@17.6.0 (location: C:\WorkSpace\GPT\Unity_Upgrade_Tasks\Unity_30Upgrade_Tasks\Library\PackageCache\com.unity.render-pipelines.core@2d66c71e606e)
+    com.unity.shadergraph@17.6.0 (location: C:\WorkSpace\GPT\Unity_Upgrade_Tasks\Unity_30Upgrade_Tasks\Library\PackageCache\com.unity.shadergraph@ef6135652377)
+    com.unity.render-pipelines.universal-config@17.6.0 (location: C:\WorkSpace\GPT\Unity_Upgrade_Tasks\Unity_30Upgrade_Tasks\Library\PackageCache\com.unity.render-pipelines.universal-config@561422b74439)
+    com.unity.editorcoroutines@6.6.0 (location: C:\WorkSpace\GPT\Unity_Upgrade_Tasks\Unity_30Upgrade_Tasks\Library\PackageCache\com.unity.editorcoroutines@8cd72baa102a)
+    com.unity.burst@2.0.0 (location: C:\WorkSpace\GPT\Unity_Upgrade_Tasks\Unity_30Upgrade_Tasks\Library\PackageCache\com.unity.burst@626e66ab421b)
+    com.unity.collections@6.6.0 (location: C:\WorkSpace\GPT\Unity_Upgrade_Tasks\Unity_30Upgrade_Tasks\Library\PackageCache\com.unity.collections@10fff0607388)
+    com.unity.mathematics@1.4.0 (location: C:\WorkSpace\GPT\Unity_Upgrade_Tasks\Unity_30Upgrade_Tasks\Library\PackageCache\com.unity.mathematics@8306a64d0cd6)
+    com.unity.graph-authoring@1.0.0 (location: C:\WorkSpace\GPT\Unity_Upgrade_Tasks\Unity_30Upgrade_Tasks\Library\PackageCache\com.unity.graph-authoring@cfd2588851ee)
+    com.unity.test-framework.performance@6.6.0 (location: C:\WorkSpace\GPT\Unity_Upgrade_Tasks\Unity_30Upgrade_Tasks\Library\PackageCache\com.unity.test-framework.performance@0a60b857a52e)
+[Subsystems] No new subsystems found in resolved package list.
+[Package Manager] Done registering packages in 0.02 seconds
+[ScriptCompilation] Requested script compilation because: AssetDatabase observed changes in script compilation related files
+Refreshing native plugins compatible for Editor in 3.77 ms, found 6 plugins.
+Starting: C:\Program Files\Unity\Hub\Editor\6000.6.0f1\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --defer-dag-verification --dagfile="Library/Bee/1900b0aE.dag" --continue-on-failure --profile="Library/Bee/backend1.traceevents" ScriptAssemblies
+WorkingDir: C:/WorkSpace/GPT/Unity_Upgrade_Tasks/Unity_30Upgrade_Tasks
+DisplayProgressbar: Compiling Scripts
+ExitCode: 0 Duration: 1s340ms
+[1478/1961  0s] ILPP-Configuration Library/ilpp-configuration.nevergeneratedoutput
+[1953/1961  0s] Csc Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp.dll (+2 others)
+Assets\Tests\DungeonRushMovementChecks.cs(55,13): warning CS0618: 'Object.FindFirstObjectByType<T>()' is obsolete: 'FindFirstObjectByType has been deprecated because it relies on instance ID ordering. Use FindAnyObjectByType instead, which does not depend on ordering.'
+
+Assets\Tests\DungeonRushMovementChecks.cs(63,16): warning CS0618: 'Object.FindFirstObjectByType<T>()' is obsolete: 'FindFirstObjectByType has been deprecated because it relies on instance ID ordering. Use FindAnyObjectByType instead, which does not depend on ordering.'
+
+Assets\Tests\DungeonRushEnemyChecks.cs(124,20): warning CS0618: 'Object.FindFirstObjectByType<T>()' is obsolete: 'FindFirstObjectByType has been deprecated because it relies on instance ID ordering. Use FindAnyObjectByType instead, which does not depend on ordering.'
+[1955/1961  0s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Assembly-CSharp-Editor.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp-Editor.dll, with 149 defines and 439 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, Unity.Pipeline.CodeGen.MethodReloadInPlaceILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+
+running Unity.Pipeline.CodeGen.MethodReloadInPlaceILPostProcessor
+[1956/1961  0s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Assembly-CSharp.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp.dll, with 151 defines and 415 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, Unity.Pipeline.CodeGen.MethodReloadInPlaceILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+
+running Unity.Pipeline.CodeGen.MethodReloadInPlaceILPostProcessor
+[1959/1961  0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp.pdb
+[1960/1961  0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp.dll
+*** Tundra build success (1.31 seconds), 6 items updated, 1961 evaluated
+Assets\Tests\DungeonRushMovementChecks.cs(55,13): warning CS0618: 'Object.FindFirstObjectByType<T>()' is obsolete: 'FindFirstObjectByType has been deprecated because it relies on instance ID ordering. Use FindAnyObjectByType instead, which does not depend on ordering.'
+Assets\Tests\DungeonRushMovementChecks.cs(63,16): warning CS0618: 'Object.FindFirstObjectByType<T>()' is obsolete: 'FindFirstObjectByType has been deprecated because it relies on instance ID ordering. Use FindAnyObjectByType instead, which does not depend on ordering.'
+Assets\Tests\DungeonRushEnemyChecks.cs(124,20): warning CS0618: 'Object.FindFirstObjectByType<T>()' is obsolete: 'FindFirstObjectByType has been deprecated because it relies on instance ID ordering. Use FindAnyObjectByType instead, which does not depend on ordering.'
+AssetDatabase: script compilation time: 1.964172s
+Total cache size 268221212
+Total cache size after purge 268221212, took 00:00:00.2742671
+Begin MonoManager ReloadAssembly
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Refreshing native plugins compatible for Editor in 3.67 ms, found 6 plugins.
+Native extension for Android target not found
+Native extension for WindowsStandalone target not found
+Refreshing native plugins compatible for Editor in 3.97 ms, found 6 plugins.
+Start HTTP server: port:7800
+Pipeline: Descriptor written to C:\WorkSpace\GPT\Unity_Upgrade_Tasks\Unity_30Upgrade_Tasks\Library\Pipeline\.unity-pipeline-port
+[Licensing::Client] Error: Code 404 while processing request (status: Found 0 entitlement groups and 0 free entitlements matching requested entitlement ids)
+[Licensing::Client] Error: Code 404 while processing request (status: Found 0 entitlement groups and 0 free entitlements matching requested entitlement ids)
+[Licensing::Client] Error: Code 404 while processing request (status: Found 0 entitlement groups and 0 free entitlements matching requested entitlement ids)
+ScheduleIndexationOnStartup MainProcess:True IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  1.760 seconds
+Domain Reload Profiling: 3112ms
+	BeginReloadAssembly (224ms)
+		DisableScriptedObjects (22ms)
+		CreateAndSetChildDomain (53ms)
+	RebuildCommonClasses (8ms)
+	RebuildNativeTypeToScriptingClass (17ms)
+	initialDomainReloadingComplete (91ms)
+	LoadAllAssembliesAndSetupDomain (1012ms)
+		LoadAssemblies (456ms)
+		TypeCache.Refresh (382ms)
+			TypeCache.ScanAssembly (362ms)
+		AnalyzeDomain (107ms)
+			BuildScriptInfoCaches (99ms)
+			ResolveRequiredComponents (6ms)
+	FinalizeReload (1760ms)
+		SetupLoadedEditorAssemblies (0ms)
+			InitializePlatformSupportModulesInManaged (6ms)
+			BeforeProcessingInitializeOnLoad (120ms)
+			ProcessInitializeOnLoadAttributes (932ms)
+			ProcessInitializeOnLoadMethodAttributes (367ms)
+			AfterProcessingInitializeOnLoad (8ms)
+		AwakeInstancesAfterBackupRestoration (29ms)
+Starting new worker id: 0 with log in C:/WorkSpace/GPT/Unity_Upgrade_Tasks/Unity_30Upgrade_Tasks/Logs/AssetImportWorkerHW0.log
+Refreshing native plugins compatible for Editor in 4.31 ms, found 6 plugins.
+
+Asset Pipeline Refresh (id=0b6c3aef7e069d04a8c234d15134a763): Total: 6.395 seconds - Initiated by InitialRefreshV2(ForceSynchronousImport)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=0 (actual=0, local cache=0, cache server=0)
+		Asset DB Process Time: managed=0 ms, native=2399 ms
+		Asset DB Callback time: managed=445 ms, native=35 ms
+		Scripting: domain reloads=1, domain reload time=1449 ms, compile time=1966 ms, other=98 ms
+		Project Asset Count: scripts=2504, non-scripts=6365
+		Asset File Changes: new=0, changed=1, moved=0, deleted=0
+		Scan Filter Count: 0
+	InvokePackagesCallback: 22.096ms
+	ApplyChangesToAssetFolders: 0.768ms
+	Scan: 123.269ms
+	Collect global state as custom dependencies: 18.534ms
+	OnSourceAssetsModified: 0.505ms
+	CategorizeScriptCompilationAssets: 62.724ms
+	ProcessAssetsWithTransientArtifactChanges: 113.021ms
+	CategorizeAssets: 94.731ms
+	CompileScripts: 1966.235ms
+	ImportOutOfDateAssets: 1792.545ms (1775.947ms without children)
+		ReloadNativeAssets: 0.051ms
+		UnloadImportedAssets: 0.850ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 1.488ms
+		ImportSchedulerStart: 14.205ms
+	PostProcessAllAssets: 447.988ms
+		VCAutoAddAssetPostprocess 1.057ms
+		XRBuildSystem.XRAssetImported 0.939ms
+		MonoPostProcessAllAssets: 445.529ms
+			AssetPostprocessor.OnPostprocessAllAssets 175.215ms
+			StyleCatalogPostProcessor.OnPostprocessAllAssets 30.713ms
+			AssetReferenceReimportMonitor.OnPostprocessAllAssets 19.559ms
+			UniversalRenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 18.466ms
+			SpriteSlicePostprocessor.OnPostprocessAllAssets 7.419ms
+			BuilderAssetPostprocessor.OnPostprocessAllAssets 6.326ms
+			SyncVS.PostprocessSyncProject 3.100ms
+			WindowAssetPostprocessingWatcher.OnPostprocessAllAssets 1.566ms
+			GraphRefreshPostprocessor.OnPostprocessAllAssets 1.545ms
+			SpeedTree9Postprocessor.OnPostprocessAllAssets 1.502ms
+			ShaderGraphAssetPostProcessor.OnPostprocessAllAssets 1.300ms
+			AssetChangedListener.OnPostprocessAllAssets 1.164ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 1.100ms
+			RetainedModeAssetPostprocessor.OnPostprocessAllAssets 1.081ms
+			MaterialPostprocessor.OnPostprocessAllAssets 0.770ms
+			AssetProcessor.OnPostprocessAllAssets 0.746ms
+			AssetChangeDetector.OnPostprocessAllAssets 0.742ms
+			EditModeScopePostprocessor.OnPostprocessAllAssets 0.727ms
+			SpriteEditorTexturePostprocessor.OnPostprocessAllAssets 0.665ms
+			ShaderReflectionAssetPostProcessor.OnPostprocessAllAssets 0.525ms
+			SpriteShapeAssetPostProcessor.OnPostprocessAllAssets 0.440ms
+			InputActionAssetPostprocessor.OnPostprocessAllAssets 0.417ms
+			ArtifactBrowserPostProcessor.OnPostprocessAllAssets 0.368ms
+			UVCSAssetPostprocessor.OnPostprocessAllAssets 0.325ms
+			PostProcessor.OnPostprocessAllAssets 0.321ms
+			SkillsProjectAssetPostprocessor.OnPostprocessAllAssets 0.315ms
+			InputActionJsonNameModifierAssetProcessor.OnPostprocessAllAssets 0.307ms
+			TextAssetPostProcessor.OnPostprocessAllAssets 0.304ms
+			ModelAssetProcessor.OnPostprocessAllAssets 0.286ms
+			SpriteLibraryAssetPostprocessor.OnPostprocessAllAssets 0.252ms
+			ProjectSettingsPostprocessor.OnPostprocessAllAssets 0.251ms
+			ReferencedClipsPostProcessor.OnPostprocessAllAssets 0.236ms
+			AudioMixerPostprocessor.OnPostprocessAllAssets 0.225ms
+			TMPro_TexturePostProcessor.OnPostprocessAllAssets 0.211ms
+			AssetEvents.OnPostprocessAllAssets 0.209ms
+			TerrainToolbarOverlayPostProcessor.OnPostprocessAllAssets 0.166ms
+			PSDImportPostProcessor.OnPostprocessAllAssets 0.165ms
+			ConfigAssetsTracker.OnPostprocessAllAssets 0.163ms
+			ThemePostprocessor.OnPostprocessAllAssets 0.163ms
+			SamplePostprocessor.OnPostprocessAllAssets 0.157ms
+			AssetDatabaseCallbacks.OnPostprocessAllAssets 0.135ms
+			SpeedTreePostProcessor.OnPostprocessAllAssets 0.126ms
+			PSDImporterAssetPostProcessor.OnPostprocessAllAssets 0.113ms
+			ScenarioDriftAssetsTracker.OnPostprocessAllAssets 0.095ms
+			AssetReloadNotifier.OnPostprocessAllAssets 0.094ms
+			AudioContainerPostProcessor.OnPostprocessAllAssets 0.063ms
+	PostAssetChangesProfiler: 12.573ms
+	UnloadStreamsBegin: 1.990ms
+	PersistCurrentRevisions: 0.217ms
+	GenerateScriptTypeHashes: 1.584ms
+	GenerateScriptTypeSerializationHashes: 2.829ms
+	Untracked: 1717.925ms
+
+Application.AssetDatabase Initial Refresh End
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.01 seconds
+Scanning for USB devices : 6.572ms
+Initializing Unity extensions:
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+[MODES] Loading mode Default (0) for mode-current-id-Unity_30Upgrade_Tasks
+Unloading 70 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 11511 unused Assets / (26.2 MB). Loaded Objects now: 12541.
+Memory consumption went from 0.64 GB to 0.61 GB.
+Total: 24.062800 ms (FindLiveObjects: 0.743000 ms CreateObjectMapping: 0.789100 ms MarkObjects: 16.060600 ms  DeleteObjects: 6.241600 ms)
+
+Opening scene 'Assets/Scenes/SampleScene.unity'
+Unloading 104 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Assets/Scenes/SampleScene.unity'
+	Deserialize:            12.818 ms
+	Integration:            16.763 ms
+	Integration of assets:  6.051 ms
+	Thread Wait Time:       1.277 ms
+	Total Operation Time:   36.908 ms
+Unloading 9 unused Assets / (0.6 MB). Loaded Objects now: 12647.
+Memory consumption went from 0.61 GB to 0.60 GB.
+Total: 16.091200 ms (FindLiveObjects: 0.458100 ms CreateObjectMapping: 0.130300 ms MarkObjects: 15.233900 ms  DeleteObjects: 0.057000 ms)
+
+Unity is not designed to run with Administrator privileges.
+
+With elevated access, scripts in your project can modify system files, registry settings, or protected areas, even accidentally.
+This could make your system unstable or unbootable.
+
+Restart as a standard user for the safest experience.
+[Project] Loading completed in 9.848 seconds
+	Project init time: 				8.904 seconds
+		Template init time: 		0.000 seconds
+		Package Manager init time: 		0.202 seconds
+		Asset Database init time: 		0.204 seconds
+		Global illumination init time: 	0.002 seconds
+		Assemblies load time: 			1.070 seconds
+		Unity extensions init time: 	0.029 seconds
+		Asset Database refresh time: 	6.395 seconds
+	Scene opening time: 			0.752 seconds
+##utp:{"type":"ProjectInfo","version":2,"phase":"Immediate","time":1796902047269,"processId":6720,"projectLoad":9.848491600000001,"projectInit":8.9038168,"templateInit":0.0,"packageManagerInit":0.2015677,"assetDatabaseInit":0.203798,"globalIlluminationInit":0.0022377,"assembliesLoad":1.0696137,"unityExtensionsInit":0.0291751,"assetDatabaseRefresh":6.3952244,"sceneOpening":0.7519345}
+##utp:{"type":"EditorInfo","version":2,"phase":"Immediate","time":1796902047269,"processId":6720,"editorVersion":"6000.6.0f1 (f7f8ed4d1e24)","branch":"6000.6/respin/6000.6.0f1-fa21a270ab12","buildType":"Release","platform":"Windows"}
+SpriteAtlasPacking completed in 0.006641 sec
+Entering Playmode with Reload Domain disabled.
+If you experience any issues, please disable "Enter Play Mode Options" in Editor Settings
+Worker ready: AssetImportWorkerHW0 0
+Loaded scene 'Temp/__Backupscenes/0.backup'
+	Deserialize:            0.855 ms
+	Integration:            553.563 ms
+	Integration of assets:  0.001 ms
+	Thread Wait Time:       0.011 ms
+	Total Operation Time:   554.431 ms
+[Licensing::Client] Error: Code 404 while processing request (status: Found 0 entitlement groups and 0 free entitlements matching requested entitlement ids)
+[Licensing::Client] Error: Code 404 while processing request (status: Found 0 entitlement groups and 0 free entitlements matching requested entitlement ids)
+[Licensing::Client] Successfully resolved entitlement details
+Start Indexing on Editor startup
+[Indexing] Starting Initial Indexing for Assets
+Reloading assemblies due to reload request.
+Reloading assemblies after forced synchronous recompile.
+Begin MonoManager ReloadAssembly
+Pipeline Server stopped
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Refreshing native plugins compatible for Editor in 3.64 ms, found 6 plugins.
+Native extension for Android target not found
+Native extension for WindowsStandalone target not found
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+Refreshing native plugins compatible for Editor in 5.49 ms, found 6 plugins.
+Start HTTP server: port:7800
+Pipeline: Descriptor written to C:\WorkSpace\GPT\Unity_Upgrade_Tasks\Unity_30Upgrade_Tasks\Library\Pipeline\.unity-pipeline-port
+[Licensing::Client] Error: Code 404 while processing request (status: Found 0 entitlement groups and 0 free entitlements matching requested entitlement ids)
+[Licensing::Client] Error: Code 404 while processing request (status: Found 0 entitlement groups and 0 free entitlements matching requested entitlement ids)
+[Licensing::Client] Error: Code 404 while processing request (status: Found 0 entitlement groups and 0 free entitlements matching requested entitlement ids)
+ScheduleIndexationOnStartup MainProcess:True IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  2.295 seconds
+Domain Reload Profiling: 3218ms
+	BeginReloadAssembly (554ms)
+		DisableScriptedObjects (51ms)
+		CreateAndSetChildDomain (240ms)
+	RebuildCommonClasses (8ms)
+	RebuildNativeTypeToScriptingClass (14ms)
+	initialDomainReloadingComplete (95ms)
+	LoadAllAssembliesAndSetupDomain (250ms)
+		LoadAssemblies (164ms)
+		TypeCache.Refresh (7ms)
+		AnalyzeDomain (10ms)
+			ResolveRequiredComponents (7ms)
+	FinalizeReload (2296ms)
+		SetupLoadedEditorAssemblies (0ms)
+			InitializePlatformSupportModulesInManaged (6ms)
+			BeforeProcessingInitializeOnLoad (239ms)
+			ProcessInitializeOnLoadAttributes (842ms)
+			ProcessInitializeOnLoadMethodAttributes (249ms)
+			AfterProcessingInitializeOnLoad (6ms)
+		AwakeInstancesAfterBackupRestoration (72ms)
+No restricted APIs configured; Validation skipped.
+Checking 38 assemblies for restricted APIs found 0 usage(s) in 2 ms
+Refreshing native plugins compatible for Editor in 4.83 ms, found 6 plugins.
+
+Asset Pipeline Refresh (id=49aabea46f12d8649879a5f10c6156ad): Total: 5.360 seconds - Initiated by StopAssetImportingV2(ForceSynchronousImport | ForceDomainReload)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=0 (actual=0, local cache=0, cache server=0)
+		Asset DB Process Time: managed=0 ms, native=2690 ms
+		Asset DB Callback time: managed=1200 ms, native=453 ms
+		Scripting: domain reloads=1, domain reload time=1013 ms, compile time=2 ms, other=0 ms
+		Project Asset Count: scripts=2504, non-scripts=6365
+		Asset File Changes: new=0, changed=0, moved=0, deleted=0
+		Scan Filter Count: 0
+	InvokePackagesCallback: 1.852ms
+	ApplyChangesToAssetFolders: 0.277ms
+	Collect global state as custom dependencies: 2.864ms
+	ProcessAssetsWithTransientArtifactChanges: 228.394ms
+	CategorizeAssets: 86.562ms
+	CompileScripts: 1.880ms
+	ImportOutOfDateAssets: 2311.805ms (2309.220ms without children)
+		CollectScriptTypesHashes: 1.560ms
+		ReloadNativeAssets: 0.953ms
+		UnloadImportedAssets: 0.238ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 0.922ms
+		ImportSchedulerStart: 0.438ms
+	PostProcessAllAssets: 1645.273ms
+		AssemblyValidation.PostprocessAllAssets 46.783ms
+		PostProcessCallbackCreateDeferredMaterials 24.184ms
+		SpriteAtlasDatabase.OnAssetPostprocessCallback 21.124ms
+		ComputeShaderImportPostprocess 13.723ms
+		ShaderAssetModifiedCallback 12.935ms
+		SpeedTreeImporter.PostprocessAllAssets 11.171ms
+		RaytracingShaderImportPostprocess 10.621ms
+		BlockShaderImporter.PostprocessAllAssets 5.716ms
+		LocalizationDatabase.AssetDatabasePostprocessCallback 5.610ms
+		XRBuildSystem.XRAssetImported 1.005ms
+		MonoPostProcessAllAssets: 1199.632ms
+			SyncVS.PostprocessSyncProject 331.449ms
+			ShaderGraphAssetPostProcessor.OnPostprocessAllAssets 224.932ms
+			PostProcessor.OnPostprocessAllAssets 45.930ms
+			InputActionJsonNameModifierAssetProcessor.OnPostprocessAllAssets 41.867ms
+			MaterialPostprocessor.OnPostprocessAllAssets 41.258ms
+			InputActionAssetPostprocessor.OnPostprocessAllAssets 40.794ms
+			AssetPostprocessor.OnPostprocessAllAssets 38.509ms
+			AssetReferenceReimportMonitor.OnPostprocessAllAssets 38.298ms
+			TextAssetPostProcessor.OnPostprocessAllAssets 27.300ms
+			SpriteSlicePostprocessor.OnPostprocessAllAssets 24.871ms
+			StyleCatalogPostProcessor.OnPostprocessAllAssets 22.155ms
+			AssetChangedListener.OnPostprocessAllAssets 21.952ms
+			UniversalRenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 14.500ms
+			SpeedTree9Postprocessor.OnPostprocessAllAssets 6.511ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 6.117ms
+			BuilderAssetPostprocessor.OnPostprocessAllAssets 5.243ms
+			RetainedModeAssetPostprocessor.OnPostprocessAllAssets 2.651ms
+			GraphRefreshPostprocessor.OnPostprocessAllAssets 1.540ms
+			TMPro_TexturePostProcessor.OnPostprocessAllAssets 1.284ms
+			WindowAssetPostprocessingWatcher.OnPostprocessAllAssets 1.231ms
+			SpriteShapeAssetPostProcessor.OnPostprocessAllAssets 1.179ms
+			SkillsProjectAssetPostprocessor.OnPostprocessAllAssets 1.168ms
+			AssetChangeDetector.OnPostprocessAllAssets 0.902ms
+			ThemePostprocessor.OnPostprocessAllAssets 0.685ms
+			ShaderReflectionAssetPostProcessor.OnPostprocessAllAssets 0.600ms
+			SpriteEditorTexturePostprocessor.OnPostprocessAllAssets 0.544ms
+			SpeedTreePostProcessor.OnPostprocessAllAssets 0.486ms
+			ArtifactBrowserPostProcessor.OnPostprocessAllAssets 0.477ms
+			ProjectSettingsPostprocessor.OnPostprocessAllAssets 0.445ms
+			SamplePostprocessor.OnPostprocessAllAssets 0.405ms
+			ModelAssetProcessor.OnPostprocessAllAssets 0.329ms
+			UVCSAssetPostprocessor.OnPostprocessAllAssets 0.320ms
+			AudioMixerPostprocessor.OnPostprocessAllAssets 0.283ms
+			AssetEvents.OnPostprocessAllAssets 0.260ms
+			ReferencedClipsPostProcessor.OnPostprocessAllAssets 0.225ms
+			EditModeScopePostprocessor.OnPostprocessAllAssets 0.203ms
+			TerrainToolbarOverlayPostProcessor.OnPostprocessAllAssets 0.183ms
+			SpriteLibraryAssetPostprocessor.OnPostprocessAllAssets 0.169ms
+			AssetDatabaseCallbacks.OnPostprocessAllAssets 0.125ms
+			PSDImportPostProcessor.OnPostprocessAllAssets 0.124ms
+			ConfigAssetsTracker.OnPostprocessAllAssets 0.109ms
+			AssetReloadNotifier.OnPostprocessAllAssets 0.089ms
+			ScenarioDriftAssetsTracker.OnPostprocessAllAssets 0.089ms
+			AudioContainerPostProcessor.OnPostprocessAllAssets 0.078ms
+			PSDImporterAssetPostProcessor.OnPostprocessAllAssets 0.072ms
+			TrackSelectedAssetsProcessor.OnPostprocessAllAssets 0.053ms
+	PostAssetChangesProfiler: 8.277ms
+	GatherAllCurrentPrimaryImportResultRevisions: 0.244ms
+	UnloadStreamsBegin: 1.224ms
+	PersistCurrentRevisions: 0.164ms
+	GenerateScriptTypeHashes: 3.327ms
+	GenerateScriptTypeSerializationHashes: 5.618ms
+	Untracked: 1049.626ms
+
+Created GICache directory at C:/Users/User/AppData/LocalLow/Unity/Caches/GiCache. Took: 0.013s, timestamps: [10.485 - 10.498]
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+Movement integration checks entered Play Mode.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+DungeonRushMovementChecks:AwaitPlay () (at Assets/Tests/DungeonRushMovementChecks.cs:57)
+UnityEditor.EditorApplication:Internal_CallUpdateFunctions ()
+
+(Filename: Assets/Tests/DungeonRushMovementChecks.cs Line: 57)
+
+INPUT focus=False window= update=ProcessEventsInDynamicUpdate editorBehavior=PointersAndKeyboardsRespectGameViewFocus
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+DungeonRushMovementChecks:Start () (at Assets/Tests/DungeonRushMovementChecks.cs:66)
+
+(Filename: Assets/Tests/DungeonRushMovementChecks.cs Line: 66)
+
+MOVEMENT W enabled=True current=True pressed=False start=(0.00, 0.00) end=(0.00, 0.00) delta=(0.00, 0.00) lock=False finished=False
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+DungeonRushMovementChecks:LateUpdate () (at Assets/Tests/DungeonRushMovementChecks.cs:86)
+
+(Filename: Assets/Tests/DungeonRushMovementChecks.cs Line: 86)
+
+MonoPathRemapper: Attempts to remap: 42489; Successful remaps: 22
+Serialized file version minimum: 23, current 23
+Pipeline Server stopped
+Killing ADB server in 2.086847 seconds.
+[Physics::Module] Cleanup current backend.
+[Physics::Module] Id: 0xf2b8ea05
+Input System module state changed to: ShutdownInProgress.
+Input Polling Thread exited.
+Input System module state changed to: Shutdown.
+[Licensing::IpcConnector] LicenseClient-User-notifications channel disconnected successfully.
+[Licensing::IpcConnector] LicenseClient-User channel disconnected successfully.
+Lingering sessions upon destruction of worker manager
+Unity Data Store service was successfully shut down
+UDS shutting down local client system
+AcceleratorClientConnectionCallback - disconnected - :0
+Cleanup mono
+CodeReloadManager destroyed
+Checking for leaked weakptr:
+  Found no leaked weakptrs.
+[Package Manager] Server process was shutdown
+##utp:{"type":"MemoryLeaks","version":2,"phase":"Immediate","time":1796902060101,"processId":6720,"allocatedMemory":24546339,"memoryLabels":[{"Default":4379965},{"Permanent":15516},{"NewDelete":70367},{"Thread":3987520},{"Manager":36581},{"VertexData":8},{"Geometry":816},{"Texture":24},{"Shader":856724},{"Material":24},{"GfxDevice":58008},{"Animation":952},{"FreeType":8},{"FontEngine":736},{"Physics":1970},{"Physics2D":16},{"Serialization":16512},{"Input":42840},{"JobScheduler":256},{"TextLib":336},{"Mono":48},{"MonoCode":832},{"ScriptingNativeRuntime":1368416},{"BaseObject":272112},{"Resource":1208},{"Renderer":2376},{"Transform":4685},{"File":7389},{"WebCam":616},{"Culling":32},{"Terrain":11442},{"Wind":24},{"STL":40},{"String":472758},{"StaticString":3808},{"Utility":2674262},{"Curl":2696},{"PoolAlloc":2888},{"AI":80},{"TypeTree":18701},{"ScriptManager":18960},{"CodeReload":448},{"RuntimeInitializeOnLoadManager":64},{"Sprites":102},{"SpriteAtlas":120},{"GI":7816},{"Director":8296},{"CloudService":7440},{"WebRequest":13047},{"VR":49650},{"SceneManager":608},{"Video":208},{"LazyScriptCache":32},{"Camera":729},{"Secure":2377},{"SerializationCache":9256},{"APIUpdating":10320},{"Subsystems":336},{"VirtualTexturing":57888},{"StaticSafetyDebugInfo":278528},{"Analytics":768},{"Hierarchy":1188},{"UIElements":40},{"CoreStats":14456},{"Identifiers":7152},{"Gui":128},{"EditorUtility":129370},{"VersionControl":8},{"Undo":931},{"AssetDatabase":9547179},{"AssetImporter":40},{"EditorGi":328},{"UnityConnect":40512},{"Upm":1912},{"UpmDiagnostics":8},{"AssetCompliance":96},{"DrivenProperties":72},{"LocalIPC":258},{"ProfilerEditor":9746},{"CoreBusinessMetrics":3598},{"Windowing":456},{"Licensing":12756},{"AssetReference":32},{"IPCStream":32}]}

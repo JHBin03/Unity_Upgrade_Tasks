@@ -1,0 +1,7 @@
+Use case: infographic-diagram
+Asset type: Korean game design storyboard, landscape 1536x1024.
+Primary request: Visualize this exact game requirement: "일반 적이 첫 두 타에는 짧게 움찔하면서 다음 공격 범위에 남고, 마지막 내려치기에는 크게 밀려나게 해줘. 피격 시 몸이 잠깐 밝아지게 하고, 벽 너머로 밀려나지 않게 해줘."
+Style: crisp polished 2D pixel art action RPG explanatory storyboard on a dark forest green presentation board. Top down forest arena, small elf swordsman with iron sword and simple red square enemies, consistent subject designs in all panels. Clean cream Korean typography, restrained golden impact arcs, cyan range outline, readable arrows.
+Composition: header "프롬프트 7 · 일반 적 피격 반응". Three large panels left to right, numbered "01 가로 베기", "02 되베기", "03 마지막 내려치기". In panels 1 and 2, enemy barely recoils and stays inside clearly drawn sword attack range, tiny short arrow. In panel 3, downward sword strike and long directional push arrow toward a stone boundary wall; enemy stops in front of wall, its entire body inside arena; no enemy or trajectory crossing the wall. A translucent faint previous position and solid final position explain displacement. Enemy flashes pale yellow-white at impact. The push arrow follows the arena floor away from the swordsman, not vertically into the air.
+Bottom explanatory labels: "첫 두 타 · 짧은 움찔, 다음 공격 연결", "마지막 타 · 큰 밀쳐내기", "피격 발광 0.12초", "벽과 장애물 관통 방지".
+Small footer "기능 설명용 콘셉트 이미지". Must look like an explanatory concept illustration, not a claimed real game screenshot or test evidence. No fake checkmarks of executed tests, no logos or watermark.

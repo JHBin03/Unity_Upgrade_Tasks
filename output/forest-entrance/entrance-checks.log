@@ -1,0 +1,44 @@
+VBCSCompilerPreWarmer: pre-warm launched (dotnet PID 12444)
+VBCSCompiler prewarm took 8.62 ms
+[Licensing::Module] Trying to connect to existing licensing client channel...
+Built from '6000.6/respin/6000.6.0f1-fa21a270ab12' branch; Version is '6000.6.0f1 (f7f8ed4d1e24) revision 16251117'; Using compiler version '194234433'; Build Type 'Release'
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-User" at "2026-12-10T16:02:21.6171794Z"
+OS: 'Windows 11  (10.0.26300) Core' Language: 'ko' Physical Memory: 32373 MB
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
+System  architecture: x64
+Process architecture: x64
+Date: 2026-12-10T16:02:21Z
+[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 6768, path: "C:/Program Files/Unity Hub/UnityLicensingClient_V1/Unity.Licensing.Client.exe")
+[Licensing::Module] LicensingClient has failed validation; ignoring
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.18.3+d7ffd15
+  Session Id:              14e6b37a3d8346dcb860fa84822c1938
+  Correlation Id:          20ec74d327012bc7cbc70eca29f01f80
+  External correlation Id: 1950924576825313837
+  Machine Id:              yTyYS/Af4XYvkLFgNjJIFNoHVqg=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-User" (connect: 0.00s, validation: 0.00s, handshake: 0.06s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-User-notifications" at "2026-12-10T16:02:21.6763289Z"
+[Licensing::Module] Error: Access token is unavailable; failed to update
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: 14569798538612-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+[Licensing::Client] Successfully updated license, isAsync: True, time: 0.00
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] Licensing Background thread has ended after 0.06s
+
+COMMAND LINE ARGUMENTS:
+C:\Program Files\Unity\Hub\Editor\6000.6.0f1\Editor\Unity.exe
+-batchmode
+-projectPath
+C:\WorkSpace\GPT\Unity_Upgrade_Tasks\Unity_30Upgrade_Tasks
+-executeMethod
+DungeonRushEntranceChecks.RunEntrance
+-quit
+-logFile
+C:\WorkSpace\GPT\Unity_Upgrade_Tasks\output\forest-entrance\entrance-checks.log
+Successfully changed project path to: C:\WorkSpace\GPT\Unity_Upgrade_Tasks\Unity_30Upgrade_Tasks
+C:/WorkSpace/GPT/Unity_Upgrade_Tasks/Unity_30Upgrade_Tasks
+[ExitDontLaunchBugReporter] Exiting without the bug reporter. Application will exit with return code 1

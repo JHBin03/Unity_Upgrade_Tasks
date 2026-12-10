@@ -1,0 +1,10 @@
+{
+  "target": "Windows x64",
+  "executable": "C:\\Users\\User\\Desktop\\Unity_과제\\게임빌드\\DungeonRush\\DungeonRush.exe",
+  "zip": "C:\\Users\\User\\Desktop\\Unity_과제\\게임빌드\\DungeonRush_Windows.zip",
+  "zipBytes": 51968748,
+  "zipSha256": "702a7bde7a636fb077e88ce1f704429fd9dba068be27bc74e4b7ee8d760e3c0e",
+  "zipIntegrity": "passed",
+  "startup": "8 seconds, responding, no initialization exceptions",
+  "buildLog": "windows-build.log"
+}

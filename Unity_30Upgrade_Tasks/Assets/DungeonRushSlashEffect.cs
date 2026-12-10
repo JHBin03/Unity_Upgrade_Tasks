@@ -64,6 +64,7 @@ internal sealed class DungeonRushSlashEffect
         Vector2 origin = combat.SwingOrigin / pixelSize;
         arc.transform.position = new Vector2(Mathf.Round(origin.x), Mathf.Round(origin.y)) * pixelSize;
         arc.color = new Color(0.87f, 0.89f, 0.90f, Opacity * (1f - fade));
+        if (combat.IsHammer) arc.color = new Color(1f, 0.72f, 0.32f, 0.65f * (1f - fade));
     }
 
     private void PaintArc(DungeonRushCombat combat, float halfArc, int step)
@@ -78,6 +79,17 @@ internal sealed class DungeonRushSlashEffect
 
         for (int i = 0; i < pixels.Length; i++)
         {
+            if (combat.IsSpear)
+            {
+                Vector2 offset = new(i % ArcSize + 0.5f - ArcSize / 2f,
+                    i / ArcSize + 0.5f - ArcSize / 2f);
+                offset *= 2f * OuterRadius / ArcSize;
+                float alongAim = Vector2.Dot(offset, combat.Aim);
+                float across = Mathf.Abs(offset.x * combat.Aim.y - offset.y * combat.Aim.x);
+                if (alongAim > 0.15f && alongAim < Mathf.Lerp(0.15f, 1f, progress) && across < 0.025f)
+                    pixels[i] = Color.white;
+                continue;
+            }
             float depth = 1f - radii[i];
             if (depth < 0f || depth > TrailThickness)
                 continue;
@@ -98,7 +110,8 @@ internal sealed class DungeonRushSlashEffect
 
     public void Dispose()
     {
-        Object.Destroy(arcSprite);
-        Object.Destroy(arcTexture);
+        DungeonRushWorldView.DestroyOwned(arcSprite);
+        DungeonRushWorldView.DestroyOwned(arcTexture);
+        DungeonRushWorldView.DestroyOwned(arc.gameObject);
     }
 }

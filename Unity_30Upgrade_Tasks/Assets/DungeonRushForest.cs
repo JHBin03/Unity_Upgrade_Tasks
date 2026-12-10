@@ -1,4 +1,4 @@
-using UnityEngine;
+﻿using UnityEngine;
 
 internal static class DungeonRushForest
 {
@@ -33,7 +33,7 @@ internal static class DungeonRushForest
         new(PropKind.Pine, -747, 85, 16, true), new(PropKind.Oak, -627, 117, 19),
         new(PropKind.Boulder, -540, 70, 20), new(PropKind.Bush, -481, 93),
         new(PropKind.Pine, -436, 87, 16), new(PropKind.Fern, -381, 44),
-        new(PropKind.Oak, -325, 102, 19, true), new(PropKind.Stones, -265, 122, 16),
+        new(PropKind.Oak, -490, 140, 19, true), new(PropKind.Stones, -265, 122, 16),
         new(PropKind.Oak, -154, 84, 19), new(PropKind.Fern, -98, 53, flip: true),
         new(PropKind.Boulder, 83, 64, 20), new(PropKind.Bush, 128, 113, flip: true),
         new(PropKind.Pine, 182, 106, 16), new(PropKind.Oak, 317, 99, 19, true),
@@ -73,7 +73,9 @@ internal static class DungeonRushForest
     {
         float pathY = 62f * Mathf.Sin(point.x * 0.0031f) + 20f * Mathf.Sin(point.x * 0.008f);
         float halfWidth = 60f + 45f * Mathf.Exp(-point.x * point.x / 47000f);
-        return Mathf.Abs(point.y - pathY) < halfWidth;
+        bool northBranch = Mathf.Abs(point.x - DungeonRushRun.ForestRescuePoint.x) < 44 && point.y >= -80 && point.y <= 215;
+        bool entranceClearing = Vector2.Distance(point, DungeonRushRun.ForestRescuePoint) < 66;
+        return Mathf.Abs(point.y - pathY) < halfWidth || northBranch || entranceClearing;
     }
 
     public static Vector2 Move(Vector2 position, Vector2 displacement, float radius)
